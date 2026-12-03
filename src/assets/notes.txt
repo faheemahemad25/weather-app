@@ -1,0 +1,37 @@
+// Wheather name terminology which weather tell us or API tell us.
+// 1. Clear  - sunny 
+// 2. Clouds - cloundy
+// 3. Rain - rain
+// 4. Snow - snow fail
+// 5. Smoke/Haze/Mist - Fog, Pollution      
+      
+console.log("Weather Status:", data.weather[0].main);
+console.log("Weather Place:", data.name);
+console.log("Weather Place Country:", data.sys.country);
+console.log("Weather Temp:", Math.round(data.main.temp));
+console.log("Weather Temp Max:", Math.round(data.main.temp_max));
+console.log("Weather Temp Min:", Math.round(data.main.temp_min));
+
+<picture className='weather-status-img-container'>
+                    {
+                      weatherData.weather[0].main === "Clear" ? (
+                        <img src="./images/clear.png" alt="weather-status-iconImg" className='weather-status-iconImg border' />
+                      ) : weatherData.weather[0].main === "Clouds" ? (
+                        <img src="./images/clouds.png" alt="weather-status-iconImg" className='weather-status-iconImg border' />
+                      ) : weatherData.weather[0].main === "Rain" ? (
+                        <img src="./images/rain.png" alt="weather-status-iconImg" className='weather-status-iconImg border' />
+                      ) : weatherData.weather[0].main === "Haze" ? (
+                        <img src="./images/Haze-Smoke-Mist.png" alt="weather-status-iconImg" className='weather-status-iconImg border' />
+                      ) : weatherData.weather[0].main === "Smoke" ?  (
+                        <img src="./images/Haze-Smoke-Mist.png" alt="weather-status-iconImg" className='weather-status-iconImg border' />
+                      ): weatherData.weather[0].main === "Mist" ?  (
+                        <img src="./images/Haze-Smoke-Mist.png" alt="weather-status-iconImg" className='weather-status-iconImg border' />
+                      ): weatherData.weather[0].main === "Snow" ?  (
+                        <img src="./images/snow.png" alt="weather-status-iconImg" className='weather-status-iconImg border' />
+                      ): (
+                        <img src="./images/default.png" alt="weather-status-iconImg" className='weather-status-iconImg border' />
+                      )
+                    }
+</picture>
+
+Readme.md file to run cmd ctrl + shift + v

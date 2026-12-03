@@ -1,0 +1,132 @@
+
+/* 📗🔖L2 :  html font-size: 62.5%; if we use then with it togeather we use body{} with font-size: 1.6rem so all text keep orifinal other wise Small or un-readable text we see.*/
+
+:root {
+  --primary-text-color: #fff;
+  --secondry-text-color: #dedede;
+  --primary-skyblue-color:#137DF5;
+  --secondary-skyblue-color: #14B1F8;
+}
+
+/* ----- utilities class ------- */
+.border {
+  /* border: 2px solid black; */
+}
+
+.super-container {
+  width: 100vw;
+  height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #d9e1f0;
+}
+
+.container {
+  width: 32rem;
+  height: 60rem;
+
+  background: linear-gradient(354deg, var(--primary-skyblue-color), var(--secondary-skyblue-color) 100%);
+  border-radius: 1rem;
+  box-shadow: 0px 0px 2rem rgba(19, 125, 245, 0.45);
+  /* 📗🔖L3 : */
+  /*   1st hozizonatal edge left and right */
+  /*  2nd vertical edge top and bottom */
+  /*  color spred as blur how much px far  */
+  padding: 6rem 3rem;
+  text-align: center;
+   
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+}
+.container-main {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+/* --------------- 1. current-date ------------------ */
+.current-date {
+  color: var(--secondry-text-color);
+}
+
+/* --------------- 2. weather-place ------------------ */
+.weather-place {
+  /* font-size: 4rem; */
+}
+
+/* --------------- 3. weather-temp ------------------ */
+.weather-temp-main {
+  font-size: 4rem;
+}
+
+.weather-temp-highLow {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 1rem;
+}
+
+/* --------------- 4. weather-status-img & weather-status-name  ------------------ */
+.weather-status-img-container {
+  display: inline-block;
+  width: 50%;
+  height: 100px;
+}
+
+.weather-status-iconImg {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.weather-status-name-container {
+  margin-top: 1rem;
+}
+
+/* --------------- 5. weather-form ------------------ */
+form {
+  display: flex;
+  justify-content: center;
+  gap: 0.4rem;
+  margin-top: 1rem;
+}
+
+input, button {
+  padding: 1rem 1.5rem;
+  border: none;
+  border-radius: 0.3rem;
+}
+
+input:focus{
+  border: none;
+  outline: none;
+}
+
+button:hover {
+  cursor: pointer;
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+/* --------------- 6. error404 message notification ------------------ */
+.errorToast-message-container {
+  margin: auto;
+
+  display: flex;
+  gap: 20px;
+
+  width: 80%;
+  padding: 16px;
+  background: white;
+  color: #333;
+  /* border-left: 4px solid #dc3545; */
+  border-radius: 8px;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.15);
+}
+
