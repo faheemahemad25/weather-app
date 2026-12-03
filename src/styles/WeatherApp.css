@@ -96,7 +96,7 @@ form {
 }
 
 input, button {
-  padding: 1rem 1.5rem;
+  padding: 1rem 1.1rem;
   border: none;
   border-radius: 0.3rem;
 }
@@ -112,6 +112,10 @@ button:hover {
 
 button:active {
   transform: scale(0.95);
+}
+
+form input {
+  font-size: 1.6rem; /* Equals 16px */
 }
 
 /* --------------- 6. error404 message notification ------------------ */
